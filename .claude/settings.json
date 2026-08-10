@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /c/git/terraform-conftest && find . -type f -not -path '*/\\\\.git/*' -not -path '*/\\\\.terraform/*' | head -100)",
+      "Read(//c/git/terraform-secret-scan/\\\\*/.git/**)",
+      "Bash(find . -type f -not -path '*/\\\\.git/*' | head -50 && echo \"---STATUS---\" && git status)",
+      "Bash(command -v conftest)",
+      "Bash(conftest --version)",
+      "Bash(command -v terraform)",
+      "Bash(command -v make)",
+      "Bash(command -v opa)",
+      "Bash(terraform validate *)",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d['planned_values']['root_module']['resources'], indent=2\\)\\)\")",
+      "Bash(curl -fsSL \"https://github.com/open-policy-agent/conftest/releases/download/v0.62.0/conftest_0.62.0_Windows_x86_64.zip\" -o conftest.zip)",
+      "Bash(unzip -o conftest.zip conftest.exe)",
+      "Bash(./conftest.exe --version)",
+      "Bash(C:/Users/Bozy_/AppData/Local/Temp/claude/c--git-terraform-secret-scan/6902ce31-1ec1-478f-8fce-7118d5e498c9/scratchpad/conftest.exe verify *)",
+      "Bash(C:/Users/Bozy_/AppData/Local/Temp/claude/c--git-terraform-secret-scan/6902ce31-1ec1-478f-8fce-7118d5e498c9/scratchpad/conftest.exe test *)",
+      "Bash(sed -i 's|    config_endpoint = \"https://config.internal.example.com\"|    config_endpoint = \"https://config.internal.example.com\"\\\\n    api_key         = \"AKIAIOSFODNN7EXAMPLE\"\\\\n    db_password     = \"sup3r-s3cret-value\"|' main.tf)",
+      "Bash(echo \"exit=$?\")"
+    ]
+  }
+}
