@@ -17,5 +17,9 @@ resource "terraform_data" "application" {
     # Reference configuration only — never commit real credentials. Inject
     # secrets at runtime from a secrets manager (Vault, AWS Secrets Manager, …).
     config_endpoint = "https://config.internal.example.com"
+
+    # DEMO: intentionally hardcoded secret to exercise the secret scan.
+    # The "Terraform secret scan" check should reject this plan.
+    api_key = "AKIAIOSFODNN7EXAMPLE"
   }
 }
