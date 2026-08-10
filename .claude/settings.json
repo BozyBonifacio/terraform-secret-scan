@@ -17,7 +17,11 @@
       "Bash(C:/Users/Bozy_/AppData/Local/Temp/claude/c--git-terraform-secret-scan/6902ce31-1ec1-478f-8fce-7118d5e498c9/scratchpad/conftest.exe verify *)",
       "Bash(C:/Users/Bozy_/AppData/Local/Temp/claude/c--git-terraform-secret-scan/6902ce31-1ec1-478f-8fce-7118d5e498c9/scratchpad/conftest.exe test *)",
       "Bash(sed -i 's|    config_endpoint = \"https://config.internal.example.com\"|    config_endpoint = \"https://config.internal.example.com\"\\\\n    api_key         = \"AKIAIOSFODNN7EXAMPLE\"\\\\n    db_password     = \"sup3r-s3cret-value\"|' main.tf)",
-      "Bash(echo \"exit=$?\")"
+      "Bash(echo \"exit=$?\")",
+      "Bash(command -v gh)",
+      "Bash(git ls-tree *)",
+      "Bash(gh --version)",
+      "Bash(git commit -q -m ' *)"
     ]
   }
 }
